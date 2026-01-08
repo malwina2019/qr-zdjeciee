@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dostęp</title>
+</head>
+
+<body style="text-align:center;font-family:Arial;padding:40px;">
+
+<h2>🔒 Podaj hasło</h2>
+
+<input type="password" id="haslo" placeholder="Hasło">
+<br><br>
+<button onclick="sprawdz()">OK</button>
+
+<p id="blad" style="color:red;"></p>
+
+<img id="foto" src="https://drive.google.com/file/d/1LirWfzPQvdsMeK1Hv4kJpt2oMxyV9zTc/view?usp=sharing" style="max-width:100%;display:none;">
+
+<script>
+function sprawdz() {
+ if (document.getElementById("haslo").value === "Pieszczoch") {
+   document.getElementById("foto").style.display = "block";
+   document.getElementById("blad").innerText = "";
+ } else {
+   document.getElementById("blad").innerText = "Błędne hasło";
+ }
+}
+</script>
+
+</body>
+</html>
